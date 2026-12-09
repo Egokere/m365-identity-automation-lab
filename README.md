@@ -1,4 +1,5 @@
 # Microsoft 365 & Entra ID Administration Lab
+# IAM & Microsoft 365 Identity Automation Lab 
 
 A hands-on Microsoft 365 Business Premium lab built to practice day-to-day identity, endpoint, and messaging administration alongside PowerShell 7 automation.
 
