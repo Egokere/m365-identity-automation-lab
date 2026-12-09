@@ -1,4 +1,4 @@
-# Microsoft 365 & Entra ID Administration Lab (IAM)
+# Microsoft 365 & Entra ID Lab (IAM) 
  
 
 A hands-on Microsoft 365 Business Premium lab built to practice day-to-day Identity and Access management life cycle. Here, I automate JML (Joiner, Mover, Leaver) with PowerShell, assigned shared mailboxes and configured Conditional Access and MFA.
