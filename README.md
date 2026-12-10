@@ -7,7 +7,7 @@ A hands-on Microsoft 365 Business Premium lab built to practice day-to-day Ident
 
 * **Automated Joiner(Onboarding) (`New-M365User.ps1`):** Created PowerShell script (`New-M365User.ps1`) that automates new user creation on Entra ID, assigns a Business Premium SKU, polls until the Exchange mailbox finishes provisioning, and delegates Full Access to the IT Support shared mailbox.
 * **Automated Leaver(Offboarding) (`Remove-M365User.ps1`):** Created another Powershell script (`Remove-M365User.ps1`) that immediately disables sign-in, revokes active refresh tokens/sessions, strips shared mailbox permissions, and reclaims the user's M365 license.
-* **Zero Trust Access (Conditional Access):** Configured an Intune Windows 10/11 compliance policy (BitLocker, Firewall, Antivirus) tied to a Conditional Access policy requiring MFA and a compliant device for all users, with Break-Glass admin exclusions.
+* **Zero Trust Access (Conditional Access):** Configured an Intune Windows 10/11 compliance policy (BitLocker, Firewall, Antivirus) tied to a Conditional Access policy requiring MFA and a compliant device for all users. (Break-Glass admin account excluded).
 * **Exchange Online (Shared Mailbox):** Set up an unlicensed IT Support shared mailbox (`FullAccess` and `SendAs` delegation), configured an inbound `[EXTERNAL]` email warning transport rule, and validated delivery paths with Message Trace.
 
 ## Example Usage
